@@ -1,31 +1,8 @@
+body {
+    background-color: #f7f9fc;
+    font-family: "Inter", sans-serif;
+}
 
-:root{--pad:16px}
-body{font-family:Inter, system-ui, Arial, sans-serif;margin:0;background:#f4f7fb}
-.app{min-height:100vh;padding:24px}
-.container{max-width:980px;margin:0 auto}
-.search-bar{display:flex;gap:8px;margin-bottom:16px}
-.search-bar input{flex:1;padding:8px;border:1px solid #ccc;border-radius:6px}
-.search-bar button{padding:8px 12px;border-radius:6px}
-.layout{display:flex;gap:16px}
-.left{flex:1}
-.right{width:260px}
-.status{padding:12px;background:#fff;border-radius:8px;margin-bottom:12px}
-.status.error{color:#b00020}
-.weather-card{background:rgba(255,255,255,0.9);padding:12px;border-radius:8px}
-.weather-card .card-head{display:flex;justify-content:space-between;align-items:center}
-.weather-card .current{display:flex;gap:12px;align-items:center}
-.forecast{display:flex;gap:8px;margin-top:8px}
-.day-card{background:#fff;padding:6px;border-radius:6px;text-align:center;font-size:12px}
-.favorites-list{list-style:none;padding:0;margin:0}
-.fav-item{display:flex;justify-content:space-between;align-items:center;padding:8px;background:#fff;border-radius:6px;margin-bottom:8px}
-.fav-name{cursor:pointer}
-
-/* backgrounds */
-.bg-sunny{background:linear-gradient(180deg,#ffe47a,#ffd27a)}
-.bg-rain{background:linear-gradient(180deg,#c8e0ff,#9fbddf)}
-.bg-snow{background:linear-gradient(180deg,#f0f7ff,#dff0ff)}
-.bg-cloudy{background:linear-gradient(180deg,#cfd8dc,#e8eef6)}
-
-/* responsive */
-@media (max-width:800px){.layout{flex-direction:column}.right{width:100%}}
-
+h1, h2, h3 {
+    color: #1e1e2f;
+}
